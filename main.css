@@ -13,7 +13,7 @@ html {
 
 
 body {
-    background: rgba(255, 255, 255, 0.74);
+    background: gray;
     width: 90%;
     max-width: 800px;
     margin: 50px auto;
